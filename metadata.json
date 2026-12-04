@@ -1,0 +1,6 @@
+{
+  "name": "AUREL ESTATES",
+  "description": "Exceptional properties. Considered living. An international luxury real estate brokerage portfolio showcasing curated residences across Dubai, London, New York, Lisbon, Toronto, and Marbella.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
